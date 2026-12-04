@@ -220,6 +220,7 @@
 | [4104-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/aso2001/LeetCode/tree/master/4104-shortest-path-with-at-most-k-consecutive-identical-characters) |
 | [4209-palindromic-path-queries-in-a-tree](https://github.com/aso2001/LeetCode/tree/master/4209-palindromic-path-queries-in-a-tree) |
 | [4220-minimum-operations-to-sort-a-string](https://github.com/aso2001/LeetCode/tree/master/4220-minimum-operations-to-sort-a-string) |
+| [4264-first-matching-character-from-both-ends](https://github.com/aso2001/LeetCode/tree/master/4264-first-matching-character-from-both-ends) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -296,6 +297,7 @@
 | ------- |
 | [2559-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/aso2001/LeetCode/tree/master/2559-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2879-minimum-changes-to-make-k-semi-palindromes](https://github.com/aso2001/LeetCode/tree/master/2879-minimum-changes-to-make-k-semi-palindromes) |
+| [4264-first-matching-character-from-both-ends](https://github.com/aso2001/LeetCode/tree/master/4264-first-matching-character-from-both-ends) |
 ## Combinatorics
 |  |
 | ------- |
