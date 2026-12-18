@@ -61,6 +61,7 @@
 | [4184-minimum-operations-to-sort-a-permutation](https://github.com/aso2001/LeetCode/tree/master/4184-minimum-operations-to-sort-a-permutation) |
 | [4205-minimum-xor-path-in-a-grid](https://github.com/aso2001/LeetCode/tree/master/4205-minimum-xor-path-in-a-grid) |
 | [4209-palindromic-path-queries-in-a-tree](https://github.com/aso2001/LeetCode/tree/master/4209-palindromic-path-queries-in-a-tree) |
+| [4230-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/aso2001/LeetCode/tree/master/4230-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [4256-construct-uniform-parity-array-i](https://github.com/aso2001/LeetCode/tree/master/4256-construct-uniform-parity-array-i) |
 | [4257-sum-of-sortable-integers](https://github.com/aso2001/LeetCode/tree/master/4257-sum-of-sortable-integers) |
 | [4258-construct-uniform-parity-array-ii](https://github.com/aso2001/LeetCode/tree/master/4258-construct-uniform-parity-array-ii) |
@@ -301,6 +302,7 @@
 | [2844-sum-of-squares-of-special-elements](https://github.com/aso2001/LeetCode/tree/master/2844-sum-of-squares-of-special-elements) |
 | [3702-maximum-subarray-with-equal-products](https://github.com/aso2001/LeetCode/tree/master/3702-maximum-subarray-with-equal-products) |
 | [3799-unique-3-digit-even-numbers](https://github.com/aso2001/LeetCode/tree/master/3799-unique-3-digit-even-numbers) |
+| [4230-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/aso2001/LeetCode/tree/master/4230-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [4257-sum-of-sortable-integers](https://github.com/aso2001/LeetCode/tree/master/4257-sum-of-sortable-integers) |
 ## Binary Search
 |  |
