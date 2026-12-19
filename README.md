@@ -19,6 +19,7 @@
 | [1776-minimum-operations-to-reduce-x-to-zero](https://github.com/aso2001/LeetCode/tree/master/1776-minimum-operations-to-reduce-x-to-zero) |
 | [1934-evaluate-the-bracket-pairs-of-a-string](https://github.com/aso2001/LeetCode/tree/master/1934-evaluate-the-bracket-pairs-of-a-string) |
 | [2012-process-tasks-using-servers](https://github.com/aso2001/LeetCode/tree/master/2012-process-tasks-using-servers) |
+| [2093-check-if-string-is-a-prefix-of-array](https://github.com/aso2001/LeetCode/tree/master/2093-check-if-string-is-a-prefix-of-array) |
 | [2193-count-fertile-pyramids-in-a-land](https://github.com/aso2001/LeetCode/tree/master/2193-count-fertile-pyramids-in-a-land) |
 | [2201-valid-arrangement-of-pairs](https://github.com/aso2001/LeetCode/tree/master/2201-valid-arrangement-of-pairs) |
 | [2210-find-target-indices-after-sorting-array](https://github.com/aso2001/LeetCode/tree/master/2210-find-target-indices-after-sorting-array) |
@@ -227,6 +228,7 @@
 | [1737-maximum-nesting-depth-of-the-parentheses](https://github.com/aso2001/LeetCode/tree/master/1737-maximum-nesting-depth-of-the-parentheses) |
 | [1934-evaluate-the-bracket-pairs-of-a-string](https://github.com/aso2001/LeetCode/tree/master/1934-evaluate-the-bracket-pairs-of-a-string) |
 | [1954-replace-all-digits-with-characters](https://github.com/aso2001/LeetCode/tree/master/1954-replace-all-digits-with-characters) |
+| [2093-check-if-string-is-a-prefix-of-array](https://github.com/aso2001/LeetCode/tree/master/2093-check-if-string-is-a-prefix-of-array) |
 | [2191-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/aso2001/LeetCode/tree/master/2191-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2243-check-if-all-as-appears-before-all-bs](https://github.com/aso2001/LeetCode/tree/master/2243-check-if-all-as-appears-before-all-bs) |
 | [2361-calculate-digit-sum-of-a-string](https://github.com/aso2001/LeetCode/tree/master/2361-calculate-digit-sum-of-a-string) |
@@ -322,6 +324,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [2093-check-if-string-is-a-prefix-of-array](https://github.com/aso2001/LeetCode/tree/master/2093-check-if-string-is-a-prefix-of-array) |
 | [2559-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/aso2001/LeetCode/tree/master/2559-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2879-minimum-changes-to-make-k-semi-palindromes](https://github.com/aso2001/LeetCode/tree/master/2879-minimum-changes-to-make-k-semi-palindromes) |
 | [4264-first-matching-character-from-both-ends](https://github.com/aso2001/LeetCode/tree/master/4264-first-matching-character-from-both-ends) |
