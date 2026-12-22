@@ -89,6 +89,7 @@
 | [3799-unique-3-digit-even-numbers](https://github.com/aso2001/LeetCode/tree/master/3799-unique-3-digit-even-numbers) |
 | [3847-minimum-swaps-to-sort-by-digit-sum](https://github.com/aso2001/LeetCode/tree/master/3847-minimum-swaps-to-sort-by-digit-sum) |
 | [3870-minimum-moves-to-clean-the-classroom](https://github.com/aso2001/LeetCode/tree/master/3870-minimum-moves-to-clean-the-classroom) |
+| [3871-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/aso2001/LeetCode/tree/master/3871-minimum-deletions-for-at-most-k-distinct-characters) |
 | [4105-smallest-unique-subarray](https://github.com/aso2001/LeetCode/tree/master/4105-smallest-unique-subarray) |
 ## Bit Manipulation
 |  |
@@ -146,6 +147,7 @@
 | [3562-maximum-score-of-non-overlapping-intervals](https://github.com/aso2001/LeetCode/tree/master/3562-maximum-score-of-non-overlapping-intervals) |
 | [3745-maximum-number-of-items-from-sale-ii](https://github.com/aso2001/LeetCode/tree/master/3745-maximum-number-of-items-from-sale-ii) |
 | [3847-minimum-swaps-to-sort-by-digit-sum](https://github.com/aso2001/LeetCode/tree/master/3847-minimum-swaps-to-sort-by-digit-sum) |
+| [3871-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/aso2001/LeetCode/tree/master/3871-minimum-deletions-for-at-most-k-distinct-characters) |
 | [4078-maximum-alternating-sum-of-squares](https://github.com/aso2001/LeetCode/tree/master/4078-maximum-alternating-sum-of-squares) |
 | [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/aso2001/LeetCode/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 | [4257-sum-of-sortable-integers](https://github.com/aso2001/LeetCode/tree/master/4257-sum-of-sortable-integers) |
@@ -164,6 +166,7 @@
 | [3153-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/aso2001/LeetCode/tree/master/3153-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3742-maximum-number-of-items-from-sale-i](https://github.com/aso2001/LeetCode/tree/master/3742-maximum-number-of-items-from-sale-i) |
 | [3745-maximum-number-of-items-from-sale-ii](https://github.com/aso2001/LeetCode/tree/master/3745-maximum-number-of-items-from-sale-ii) |
+| [3871-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/aso2001/LeetCode/tree/master/3871-minimum-deletions-for-at-most-k-distinct-characters) |
 | [4078-maximum-alternating-sum-of-squares](https://github.com/aso2001/LeetCode/tree/master/4078-maximum-alternating-sum-of-squares) |
 | [4084-maximize-sum-of-squares-of-digits](https://github.com/aso2001/LeetCode/tree/master/4084-maximize-sum-of-squares-of-digits) |
 | [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/aso2001/LeetCode/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
@@ -243,6 +246,7 @@
 | [3576-find-subtree-sizes-after-changes](https://github.com/aso2001/LeetCode/tree/master/3576-find-subtree-sizes-after-changes) |
 | [3811-reverse-degree-of-a-string](https://github.com/aso2001/LeetCode/tree/master/3811-reverse-degree-of-a-string) |
 | [3860-resulting-string-after-adjacent-removals](https://github.com/aso2001/LeetCode/tree/master/3860-resulting-string-after-adjacent-removals) |
+| [3871-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/aso2001/LeetCode/tree/master/3871-minimum-deletions-for-at-most-k-distinct-characters) |
 | [4104-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/aso2001/LeetCode/tree/master/4104-shortest-path-with-at-most-k-consecutive-identical-characters) |
 | [4209-palindromic-path-queries-in-a-tree](https://github.com/aso2001/LeetCode/tree/master/4209-palindromic-path-queries-in-a-tree) |
 | [4220-minimum-operations-to-sort-a-string](https://github.com/aso2001/LeetCode/tree/master/4220-minimum-operations-to-sort-a-string) |
@@ -449,6 +453,7 @@
 |  |
 | ------- |
 | [1396-count-servers-that-communicate](https://github.com/aso2001/LeetCode/tree/master/1396-count-servers-that-communicate) |
+| [3871-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/aso2001/LeetCode/tree/master/3871-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Ordered Set
 |  |
 | ------- |
