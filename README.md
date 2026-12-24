@@ -176,6 +176,7 @@
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/aso2001/LeetCode/tree/master/0002-add-two-numbers) |
+| [0319-bulb-switcher](https://github.com/aso2001/LeetCode/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/aso2001/LeetCode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/aso2001/LeetCode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0866-rectangle-overlap](https://github.com/aso2001/LeetCode/tree/master/0866-rectangle-overlap) |
@@ -539,4 +540,8 @@
 |  |
 | ------- |
 | [2227-sum-of-subarray-ranges](https://github.com/aso2001/LeetCode/tree/master/2227-sum-of-subarray-ranges) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/aso2001/LeetCode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
