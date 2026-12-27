@@ -208,6 +208,7 @@
 | [4256-construct-uniform-parity-array-i](https://github.com/aso2001/LeetCode/tree/master/4256-construct-uniform-parity-array-i) |
 | [4257-sum-of-sortable-integers](https://github.com/aso2001/LeetCode/tree/master/4257-sum-of-sortable-integers) |
 | [4258-construct-uniform-parity-array-ii](https://github.com/aso2001/LeetCode/tree/master/4258-construct-uniform-parity-array-ii) |
+| [4275-traffic-signal-color](https://github.com/aso2001/LeetCode/tree/master/4275-traffic-signal-color) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -260,6 +261,7 @@
 | [4209-palindromic-path-queries-in-a-tree](https://github.com/aso2001/LeetCode/tree/master/4209-palindromic-path-queries-in-a-tree) |
 | [4220-minimum-operations-to-sort-a-string](https://github.com/aso2001/LeetCode/tree/master/4220-minimum-operations-to-sort-a-string) |
 | [4264-first-matching-character-from-both-ends](https://github.com/aso2001/LeetCode/tree/master/4264-first-matching-character-from-both-ends) |
+| [4275-traffic-signal-color](https://github.com/aso2001/LeetCode/tree/master/4275-traffic-signal-color) |
 | [4346-subsequence-after-one-replacement](https://github.com/aso2001/LeetCode/tree/master/4346-subsequence-after-one-replacement) |
 ## Dynamic Programming
 |  |
@@ -374,6 +376,7 @@
 | [3811-reverse-degree-of-a-string](https://github.com/aso2001/LeetCode/tree/master/3811-reverse-degree-of-a-string) |
 | [3860-resulting-string-after-adjacent-removals](https://github.com/aso2001/LeetCode/tree/master/3860-resulting-string-after-adjacent-removals) |
 | [4212-toggle-light-bulbs](https://github.com/aso2001/LeetCode/tree/master/4212-toggle-light-bulbs) |
+| [4275-traffic-signal-color](https://github.com/aso2001/LeetCode/tree/master/4275-traffic-signal-color) |
 ## Segment Tree
 |  |
 | ------- |
