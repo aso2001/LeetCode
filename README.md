@@ -69,6 +69,7 @@
 | [4257-sum-of-sortable-integers](https://github.com/aso2001/LeetCode/tree/master/4257-sum-of-sortable-integers) |
 | [4258-construct-uniform-parity-array-ii](https://github.com/aso2001/LeetCode/tree/master/4258-construct-uniform-parity-array-ii) |
 | [4284-smallest-stable-index-i](https://github.com/aso2001/LeetCode/tree/master/4284-smallest-stable-index-i) |
+| [4330-minimum-lights-to-illuminate-a-road](https://github.com/aso2001/LeetCode/tree/master/4330-minimum-lights-to-illuminate-a-road) |
 ## Hash Table
 |  |
 | ------- |
@@ -220,6 +221,7 @@
 | [3644-minimum-positive-sum-subarray](https://github.com/aso2001/LeetCode/tree/master/3644-minimum-positive-sum-subarray) |
 | [3765-minimum-cost-to-divide-array-into-subarrays](https://github.com/aso2001/LeetCode/tree/master/3765-minimum-cost-to-divide-array-into-subarrays) |
 | [4284-smallest-stable-index-i](https://github.com/aso2001/LeetCode/tree/master/4284-smallest-stable-index-i) |
+| [4330-minimum-lights-to-illuminate-a-road](https://github.com/aso2001/LeetCode/tree/master/4330-minimum-lights-to-illuminate-a-road) |
 ## String
 |  |
 | ------- |
