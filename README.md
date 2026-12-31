@@ -462,6 +462,7 @@
 |  |
 | ------- |
 | [1309-sort-items-by-groups-respecting-dependencies](https://github.com/aso2001/LeetCode/tree/master/1309-sort-items-by-groups-respecting-dependencies) |
+| [1916-find-center-of-star-graph](https://github.com/aso2001/LeetCode/tree/master/1916-find-center-of-star-graph) |
 | [2198-process-restricted-friend-requests](https://github.com/aso2001/LeetCode/tree/master/2198-process-restricted-friend-requests) |
 | [2201-valid-arrangement-of-pairs](https://github.com/aso2001/LeetCode/tree/master/2201-valid-arrangement-of-pairs) |
 | [3826-maximum-profit-from-valid-topological-order-in-dag](https://github.com/aso2001/LeetCode/tree/master/3826-maximum-profit-from-valid-topological-order-in-dag) |
