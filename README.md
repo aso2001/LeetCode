@@ -336,6 +336,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/aso2001/LeetCode/tree/master/0278-first-bad-version) |
 | [1307-ugly-number-iii](https://github.com/aso2001/LeetCode/tree/master/1307-ugly-number-iii) |
 | [1573-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/aso2001/LeetCode/tree/master/1573-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1776-minimum-operations-to-reduce-x-to-zero](https://github.com/aso2001/LeetCode/tree/master/1776-minimum-operations-to-reduce-x-to-zero) |
@@ -567,4 +568,8 @@
 |  |
 | ------- |
 | [3826-maximum-profit-from-valid-topological-order-in-dag](https://github.com/aso2001/LeetCode/tree/master/3826-maximum-profit-from-valid-topological-order-in-dag) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/aso2001/LeetCode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
