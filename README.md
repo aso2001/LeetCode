@@ -20,6 +20,7 @@
 | [1934-evaluate-the-bracket-pairs-of-a-string](https://github.com/aso2001/LeetCode/tree/master/1934-evaluate-the-bracket-pairs-of-a-string) |
 | [2012-process-tasks-using-servers](https://github.com/aso2001/LeetCode/tree/master/2012-process-tasks-using-servers) |
 | [2093-check-if-string-is-a-prefix-of-array](https://github.com/aso2001/LeetCode/tree/master/2093-check-if-string-is-a-prefix-of-array) |
+| [2103-find-all-groups-of-farmland](https://github.com/aso2001/LeetCode/tree/master/2103-find-all-groups-of-farmland) |
 | [2193-count-fertile-pyramids-in-a-land](https://github.com/aso2001/LeetCode/tree/master/2193-count-fertile-pyramids-in-a-land) |
 | [2201-valid-arrangement-of-pairs](https://github.com/aso2001/LeetCode/tree/master/2201-valid-arrangement-of-pairs) |
 | [2210-find-target-indices-after-sorting-array](https://github.com/aso2001/LeetCode/tree/master/2210-find-target-indices-after-sorting-array) |
@@ -116,6 +117,7 @@
 | [1309-sort-items-by-groups-respecting-dependencies](https://github.com/aso2001/LeetCode/tree/master/1309-sort-items-by-groups-respecting-dependencies) |
 | [1380-number-of-closed-islands](https://github.com/aso2001/LeetCode/tree/master/1380-number-of-closed-islands) |
 | [1396-count-servers-that-communicate](https://github.com/aso2001/LeetCode/tree/master/1396-count-servers-that-communicate) |
+| [2103-find-all-groups-of-farmland](https://github.com/aso2001/LeetCode/tree/master/2103-find-all-groups-of-farmland) |
 | [3823-count-islands-with-total-value-divisible-by-k](https://github.com/aso2001/LeetCode/tree/master/3823-count-islands-with-total-value-divisible-by-k) |
 | [3870-minimum-moves-to-clean-the-classroom](https://github.com/aso2001/LeetCode/tree/master/3870-minimum-moves-to-clean-the-classroom) |
 ## Matrix
@@ -124,6 +126,7 @@
 | [0864-image-overlap](https://github.com/aso2001/LeetCode/tree/master/0864-image-overlap) |
 | [1380-number-of-closed-islands](https://github.com/aso2001/LeetCode/tree/master/1380-number-of-closed-islands) |
 | [1396-count-servers-that-communicate](https://github.com/aso2001/LeetCode/tree/master/1396-count-servers-that-communicate) |
+| [2103-find-all-groups-of-farmland](https://github.com/aso2001/LeetCode/tree/master/2103-find-all-groups-of-farmland) |
 | [2193-count-fertile-pyramids-in-a-land](https://github.com/aso2001/LeetCode/tree/master/2193-count-fertile-pyramids-in-a-land) |
 | [2349-check-if-there-is-a-valid-parentheses-string-path](https://github.com/aso2001/LeetCode/tree/master/2349-check-if-there-is-a-valid-parentheses-string-path) |
 | [3823-count-islands-with-total-value-divisible-by-k](https://github.com/aso2001/LeetCode/tree/master/3823-count-islands-with-total-value-divisible-by-k) |
@@ -310,6 +313,7 @@
 | [1309-sort-items-by-groups-respecting-dependencies](https://github.com/aso2001/LeetCode/tree/master/1309-sort-items-by-groups-respecting-dependencies) |
 | [1380-number-of-closed-islands](https://github.com/aso2001/LeetCode/tree/master/1380-number-of-closed-islands) |
 | [1396-count-servers-that-communicate](https://github.com/aso2001/LeetCode/tree/master/1396-count-servers-that-communicate) |
+| [2103-find-all-groups-of-farmland](https://github.com/aso2001/LeetCode/tree/master/2103-find-all-groups-of-farmland) |
 | [2201-valid-arrangement-of-pairs](https://github.com/aso2001/LeetCode/tree/master/2201-valid-arrangement-of-pairs) |
 | [2347-count-nodes-equal-to-average-of-subtree](https://github.com/aso2001/LeetCode/tree/master/2347-count-nodes-equal-to-average-of-subtree) |
 | [3576-find-subtree-sizes-after-changes](https://github.com/aso2001/LeetCode/tree/master/3576-find-subtree-sizes-after-changes) |
